@@ -115,11 +115,9 @@ git init
 git add .
 git commit -m "feat: implementar aplicação Reboot Recycle"
 git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/reboot-recycle.git
+git remote add origin https://github.com/tiagosavoia/reboot-recycle.git
 git push -u origin main
 ```
-
-Substitua `SEU-USUARIO` pelo seu usuário do GitHub.
 
 ## Antes de colocar em produção
 
