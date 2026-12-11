@@ -1,0 +1,10 @@
+{
+  "name": "Reboot Recycle",
+  "short_name": "Reboot",
+  "description": "Agendamento e acompanhamento de coleta de resíduos eletrônicos.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07583e",
+  "theme_color": "#08734e",
+  "icons": []
+}

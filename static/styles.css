@@ -1,0 +1,117 @@
+:root{
+  --green:#1d6b49;--green-btn:#2a7352;--green-deep:#07412e;
+  --lime:#a3e04b;--nav:#c9f09c;--text:#365c4c;--muted:#7a8981;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Arial,Helvetica,sans-serif;color:var(--text)}
+body{background:#e7ece8;display:flex;justify-content:center;align-items:center}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.app-frame{width:min(100%,430px);height:min(920px,100dvh);min-height:620px;background:var(--green-deep);position:relative;overflow:hidden;box-shadow:0 12px 45px #183a2c30}
+
+/* fundo verde padrão (igual ao Figma) */
+.screen{height:100%;overflow-y:auto;padding-bottom:72px;scrollbar-width:thin;
+  background:radial-gradient(ellipse at 50% 100%,#1f8f63 0,#0f6a47 45%,#07412e 100%)}
+.screen.no-nav{padding-bottom:0}
+.top-green{height:34px}
+.panel{background:#fff;border-radius:22px;margin:0 14px 14px;padding:26px 20px 30px;min-height:calc(100% - 48px)}
+.panel.auth-panel{padding-top:30px}
+
+/* logo */
+.logo-img{display:block;object-fit:contain}
+.splash{height:100%;min-height:620px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff;padding:35px 25px}
+.splash .logo-img{width:130px;height:130px}
+.brand-name{font-size:12px;font-weight:800;letter-spacing:.4px;color:inherit;margin-top:10px}
+.splash p{font-size:11px;color:#f0f8f1;margin:6px 0 0}
+.splash .primary{margin-top:90px;background:#fff;color:var(--green);min-width:220px;border-radius:999px;padding:11px 30px;font-size:13px}
+
+/* login */
+.login-screen{min-height:100%;padding:48px 28px 30px;color:#fff}
+.login-headline{font-size:24px;line-height:1.25;font-weight:800;max-width:230px;margin:0 0 6px}
+.login-illustration{display:flex;justify-content:flex-end;padding-right:6px}
+.login-illustration .logo-img{width:150px;height:178px}
+.login-form input{background:#fff;border:0;margin:8px 0;border-radius:6px;padding:13px 14px;color:#365c4c}
+.login-form input::placeholder{color:#8a948f}
+.pw-wrap{position:relative}
+.pw-wrap input{padding-right:42px}
+.pw-toggle{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:#7a8981;padding:6px;display:grid;place-items:center}
+.login-form .primary{background:#fff;color:var(--green);margin-top:14px}
+.login-screen .text-link{color:#fff;margin-top:14px}
+
+/* tipografia */
+h1{font-size:24px;text-align:center;color:var(--green);margin:0 0 22px;font-weight:800;letter-spacing:.3px}
+h2{font-size:18px;color:var(--green);margin:0 0 12px}
+h3{font-size:14px;color:var(--green);margin:20px 0 9px;font-weight:800}
+p{font-size:12px;line-height:1.55;color:#53665d}
+
+/* campos: borda verde-limão, rótulo dentro (placeholder) */
+.field{margin:14px 0}
+.field label{display:block}
+input,textarea,select{width:100%;padding:13px 14px;border:2px solid var(--lime);border-radius:6px;background:#fff;color:#3d5549;font-size:13px;outline:none}
+input::placeholder,textarea::placeholder{color:#8a948f}
+input:focus,textarea:focus,select:focus{border-color:var(--green);box-shadow:0 0 0 3px #1d6b4922}
+textarea{min-height:90px;resize:vertical}
+/* campos cinza da tela de agendamento */
+.panel .soft-field,.panel textarea#notes,.panel .quantity-row input{background:#f0f0f0;border:0;border-radius:4px}
+
+/* botões */
+.primary,.secondary{display:block;border:0;border-radius:6px;padding:11px 28px;font-size:12px;font-weight:700;min-width:150px;margin:22px auto 0}
+.primary{background:var(--green-btn);color:#fff}
+.secondary{background:#e7f3dc;color:var(--green);margin-top:12px}
+.text-link{display:block;text-align:center;font-size:12px;color:var(--green);text-decoration:none;margin:15px auto 0;cursor:pointer}
+.helper{font-size:10px;color:#829087;text-align:center;line-height:1.5}
+
+/* calendário */
+.calendar{border:2px solid var(--lime);border-radius:8px;padding:10px;margin:8px 0 18px}
+.calendar-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px}
+.calendar-head strong{display:block;font-size:12px;color:#587665}.calendar-head strong::first-letter{text-transform:uppercase}
+.month-button{border:0;background:transparent;color:#f08a1c;border-radius:6px;width:28px;height:27px;font-size:20px}
+.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;text-align:center}
+.calendar-grid span,.calendar-grid button{border:0;background:transparent;color:#6c7b72;padding:7px 0;font-size:10px;border-radius:5px}
+.calendar-grid span:nth-child(-n+7){color:var(--green);font-weight:700}
+.calendar-grid button.available{background:#e7f3d4;color:#2d6b43;font-weight:bold}
+.calendar-grid button.selected{background:var(--green-btn);color:#fff}
+
+/* materiais e quantidades */
+.material-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.material-option{display:flex;align-items:center;gap:7px;background:#f0f0f0;border-radius:4px;padding:9px;font-size:10px;color:#587064}
+.material-option input{width:auto;margin:0;accent-color:var(--green-btn)}
+.quantity-row{margin:9px 0}
+.quantity-row label{display:block;font-size:11px;margin-bottom:5px;color:#587064}
+
+/* tela Sobre */
+.about{text-align:center}
+.about .logo-img{width:96px;height:96px;margin:4px auto 6px}
+.about h1{font-size:15px;margin:0 0 14px}
+.about p{font-size:10.5px;color:#1f2a25;margin:8px 0}
+.about .why{font-weight:700}
+.about .bullets{text-align:center}
+.about .team{margin-top:16px;font-size:10px;color:#3d5549}
+.about .team b{display:block;color:var(--green);font-size:11px;margin-bottom:4px}
+
+/* tela Coleta */
+.success-panel{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.success-panel h2{color:#1f2a25;font-size:26px;line-height:1.2;max-width:260px;margin:0}
+.success-badge{margin:34px 0 46px}
+.success-ask{color:var(--green);font-weight:800;font-size:13px;margin:0}
+
+/* menu inferior (Figma: logo, Sair, Busca, Sobre, Agenda) */
+.bottom-nav{position:absolute;bottom:0;left:0;right:0;height:64px;background:var(--nav);display:flex;align-items:center;justify-content:space-around;padding-bottom:env(safe-area-inset-bottom);z-index:4}
+.bottom-nav button{border:0;background:transparent;color:#2b6b49;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:52px;padding:4px 5px}
+.bottom-nav small{font-size:10px}
+.bottom-nav svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.nav-logo .logo-img{width:38px;height:38px}
+.bottom-nav .nav-home{min-width:48px}
+.hidden{display:none!important}
+
+/* cartões e listas */
+.info-card,.schedule-card{background:#f7faf5;border:1px solid #e3ecde;border-radius:11px;padding:12px;margin:10px 0}
+.info-card strong,.schedule-card strong{font-size:12px;color:#315b47}
+.info-card p,.schedule-card p{margin:5px 0}
+.pill{display:inline-block;border-radius:20px;padding:5px 9px;background:#e4f2d7;color:#286344;font-size:10px;font-weight:bold}
+.inline-button{border:0;background:#e7f3dc;color:var(--green);border-radius:7px;padding:8px 10px;font-size:10px;font-weight:bold;margin:5px 5px 0 0}
+.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}
+.toast{position:fixed;bottom:78px;left:50%;transform:translateX(-50%);padding:11px 16px;border-radius:9px;background:#173d2d;color:#fff;font-size:12px;max-width:90%;text-align:center;opacity:0;pointer-events:none;transition:opacity .2s;z-index:10}
+.toast.show{opacity:1}
+@media(min-width:600px){.app-frame{height:850px;border-radius:24px}.bottom-nav{border-radius:0 0 24px 24px}}

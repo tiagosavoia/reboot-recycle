@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4f26a"/><stop offset="1" stop-color="#2f9e4f"/></linearGradient>
+    <g id="arrow">
+      <path d="M54.6 19.9 L75.8 56.9" stroke="url(#g)" stroke-width="11" fill="none"/>
+      <polygon points="83.6,52.4 68,61.4 81.8,70" fill="url(#g)"/>
+      <path d="M56 27 L66 44" stroke="#0b4d33" stroke-width="1.5" fill="none"/>
+      <circle cx="56" cy="27" r="1.7" fill="#0b4d33"/><circle cx="66" cy="44" r="1.7" fill="#0b4d33"/>
+    </g>
+  </defs>
+  <use href="#arrow"/>
+  <use href="#arrow" transform="rotate(120 50 56)"/>
+  <use href="#arrow" transform="rotate(240 50 56)"/>
+</svg>

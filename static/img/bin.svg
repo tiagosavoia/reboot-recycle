@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 190">
+  <rect x="22" y="22" width="52" height="34" rx="3" fill="#cfd8d6"/><rect x="27" y="27" width="42" height="24" fill="#5c7f8a"/>
+  <rect x="80" y="8" width="38" height="52" rx="3" fill="#aeb9b7"/><rect x="85" y="14" width="28" height="30" fill="#415d66"/>
+  <rect x="104" y="30" width="38" height="28" rx="3" fill="#e4ebe9"/><rect x="108" y="34" width="30" height="16" fill="#6f8e98"/>
+  <rect x="50" y="50" width="30" height="46" rx="4" fill="#d9e0de"/><rect x="54" y="56" width="22" height="30" fill="#2d4a55"/>
+  <rect x="14" y="62" width="132" height="14" rx="5" fill="#1c8a4c"/>
+  <path d="M20 76 H140 L130 178 Q129 186 121 186 H39 Q31 186 30 178 Z" fill="#1fa05a"/>
+  <path d="M20 76 H140 L137 108 H23 Z" fill="#27b266" opacity=".45"/>
+  <g transform="translate(80 130) scale(.62) translate(-50 -56)" stroke="#fff" fill="none" stroke-width="11">
+    <g id="w"><path d="M54.6 19.9 L75.8 56.9"/><polygon points="83.6,52.4 68,61.4 81.8,70" fill="#fff" stroke="none"/></g>
+    <use href="#w" transform="rotate(120 50 56)"/><use href="#w" transform="rotate(240 50 56)"/>
+  </g>
+</svg>
